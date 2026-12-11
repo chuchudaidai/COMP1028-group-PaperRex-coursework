@@ -1,0 +1,1 @@
+Add benchmark option comparing index with linear scan

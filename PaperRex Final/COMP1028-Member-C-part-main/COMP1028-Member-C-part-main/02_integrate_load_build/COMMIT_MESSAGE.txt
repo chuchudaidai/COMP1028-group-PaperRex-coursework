@@ -1,0 +1,1 @@
+Integrate team modules: real menu loop with load collection and build index

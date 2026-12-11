@@ -1,0 +1,14 @@
+==== Member B benchmark ====
+docs=200  terms/doc=500  vocabulary=2000  queries=2000
+
+index build      : 5.0 ms  (terms=2000, postings=88585, tokens=100000)
+
+method                 total (ms)   per query (ms)
+----------------------------------------------------
+inverted index         6.00         0.003       
+linear scan            856.00       0.428       
+----------------------------------------------------
+speed-up              : 142.7x
+sanity (top-10 hits)  : index=20000  linear=20000
+
+note: clock() 分辨率约 1 ms，单次查询耗时仅供参考。

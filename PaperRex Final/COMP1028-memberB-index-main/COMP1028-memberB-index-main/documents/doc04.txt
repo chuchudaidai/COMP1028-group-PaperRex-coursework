@@ -1,0 +1,1 @@
+Solar panels convert sunlight into electricity. A solar panel produces direct current, and an inverter converts it to alternating current for the grid.

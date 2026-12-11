@@ -1,0 +1,1 @@
+C programming uses arrays, pointers and dynamic memory. A linked list is built from pointers, and a hash table uses an array of lists to make search fast.
